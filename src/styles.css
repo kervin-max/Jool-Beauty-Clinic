@@ -2100,3 +2100,8 @@ body { background: var(--paper); }
 .home-page .treatment-comparison { display: none; }
 .treatments-page > :not(.services-section):not(.treatment-comparison) { display: none; }
 .treatments-page .services-section { padding-top: 72px; }
+
+/* Footer links sit on the right */
+@media (min-width: 761px) {
+  .footer .footer-links { display: flex; flex-wrap: wrap; justify-content: center; margin: 0; padding-left: 30px; }
+}
