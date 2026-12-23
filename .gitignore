@@ -1,0 +1,25 @@
+# installed packages and build output
+node_modules/
+dist/
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# logs and system files
+*.log
+.DS_Store
+Thumbs.db
+
+# editor settings
+.vscode/
+.idea/
+
+# AI tool files (remove these lines if you want them in the repo)
+.agents/
+.codex/
+.impeccable/
+
+# zip backups
+*.zip
