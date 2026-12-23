@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Facebook, Menu, Phone } from "lucide-react";
+import { Facebook, Menu, Phone, X } from "lucide-react";
 import { announcements } from "./announcements.js";
 import "./styles.css";
 

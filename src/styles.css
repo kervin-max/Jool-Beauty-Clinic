@@ -2105,3 +2105,13 @@ body { background: var(--paper); }
 @media (min-width: 761px) {
   .footer .footer-links { display: flex; flex-wrap: wrap; justify-content: center; margin: 0; padding-left: 30px; }
 }
+
+@media (max-width: 650px) {
+  .hero-actions { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 14px; }
+  .hero-actions .button { padding: 14px; gap: 8px; font-size: 15px; }
+  .hero-actions .text-link { font-size: 15px; }
+}
+
+.lead { width: min(700px, 96vw); padding: 20px 12px; }
+.lead > a { margin: 12px 8px 0; padding: 13px; border: 1px solid #101e43; border-radius: 999px; font-weight: 700; text-decoration: none; }
+.lead > a:hover { background: #101e43; color: #fff; }
